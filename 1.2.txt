@@ -1,0 +1,13 @@
+
+import sys
+def solve():
+  
+if __name__ == "__main__":
+ solve()
+conversion = input()
+number = input()
+
+if conversion == "D2B":
+    print(bin(int(number))[2:])
+elif conversion == "B2D":
+    print(int(number, 2))
